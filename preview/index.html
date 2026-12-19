@@ -178,7 +178,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
 .tiles-note{text-align:center;margin-top:26px;font-size:13px;color:var(--mut)}
 .tiles-note a{color:var(--acc);border-bottom:1px solid rgba(255,1,79,.4)}
 
-.detail{position:absolute;inset:0;background:var(--box);opacity:0;pointer-events:none;transition:opacity .35s;z-index:10;display:flex;flex-direction:column}
+.detail{position:absolute;inset:0;background:var(--box);opacity:0;pointer-events:none;transition:opacity .35s;z-index:20;display:flex;flex-direction:column}
 .detail.show{opacity:1;pointer-events:auto}
 .dwrap{flex:1 1 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;padding:56px 56px 12px;min-height:0;overflow-y:auto}
 .dimg{background:#101014;border:1px solid var(--line)}
@@ -414,29 +414,29 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
         <h2 class="ptitle"><span>My</span> <span>portfolio</span></h2>
         <div class="divider"><i></i><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5h6v2"/></svg><i></i></div>
         <div class="tiles" id="tiles"></div>
-        <p class="tiles-note">13 websites built and managed. <a href="https://safiportfolio.github.io/work.html" target="_blank" rel="noopener">See the full list of work</a>.</p>
+        <p class="tiles-note">13 websites built and managed. <a href="https://safiportfolio.github.io/work.html">See the full list of work</a>.</p>
       </div>
-      <div class="detail" id="detail">
-        <button class="close" aria-label="Close project"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
-        <div class="dwrap">
-          <div class="dimg"><img id="dimg" src="" alt=""></div>
-          <div class="dinfo">
-            <h3 id="dtitle"></h3>
-            <ul>
-              <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span><b>Client</b> : <span class="v" id="dclient"></span></span></li>
-              <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5h6v2"/></svg><span><b>Category</b> : <span class="v" id="dcat"></span></span></li>
-              <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M8 3v4M16 3v4M3 11h18"/></svg><span><b>Year</b> : <span class="v" id="dyear"></span></span></li>
-            </ul>
-            <p id="ddesc" style="font-size:14px;color:var(--mut);margin-top:14px;line-height:1.8"></p>
-            <div class="stats" id="dstats"></div>
-            <hr>
-            <div class="btns" id="dbtns"></div>
-          </div>
+    </div>
+    <div class="detail" id="detail">
+      <button class="close" aria-label="Close project"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      <div class="dwrap">
+        <div class="dimg"><img id="dimg" src="" alt=""></div>
+        <div class="dinfo">
+          <h3 id="dtitle"></h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span><b>Client</b> : <span class="v" id="dclient"></span></span></li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5h6v2"/></svg><span><b>Category</b> : <span class="v" id="dcat"></span></span></li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M8 3v4M16 3v4M3 11h18"/></svg><span><b>Year</b> : <span class="v" id="dyear"></span></span></li>
+          </ul>
+          <p id="ddesc" style="font-size:14px;color:var(--mut);margin-top:14px;line-height:1.8"></p>
+          <div class="stats" id="dstats"></div>
+          <hr>
+          <div class="btns" id="dbtns"></div>
         </div>
-        <div class="dnav">
-          <button id="dprev" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="M15 18 9 12l6-6"/></svg></button>
-          <button id="dnext" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
-        </div>
+      </div>
+      <div class="dnav">
+        <button id="dprev" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="M15 18 9 12l6-6"/></svg></button>
+        <button id="dnext" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
       </div>
     </div>
   </section>
@@ -602,7 +602,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
     document.getElementById('dclient').textContent=p.c;
     document.getElementById('dcat').textContent=p.cat;
     var f3=p.f3[0]+'</b> : <span class="v">'+p.f3[1]+'</span>';
-    document.getElementById('dyear').parentElement.innerHTML='<b>'+p.f3[0]+'</b> : <span class="v">'+p.f3[1]+'</span>';
+    document.getElementById('dyear').parentElement.innerHTML='<b>'+p.f3[0]+'</b> : <span class="v" id="dyear">'+p.f3[1]+'</span>';
     document.getElementById('ddesc').textContent=p.d;
     var st=document.getElementById('dstats');st.innerHTML='';
     p.s.forEach(function(x){var d=document.createElement('div');d.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span>';st.appendChild(d);});
