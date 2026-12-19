@@ -40,6 +40,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
 /* photo column */
 .photo{position:fixed;left:0;top:0;width:33.3333%;height:100vh;padding:24px 0 24px 24px}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.photo .m{display:none}
 
 /* grid */
 .grid{position:fixed;left:33.3333%;top:0;width:66.6667%;height:100vh;overflow:hidden}
@@ -222,7 +223,9 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
 /* mobile */
 @media (max-width:900px){
   body{overflow:auto}
-  .photo{display:none}
+  .photo{position:relative;width:100%;height:auto;padding:14px 14px 0}
+  .photo .d{display:none}
+  .photo .m{display:block;width:100%;height:auto;border-radius:2px}
   .grid{position:static;width:100%;height:auto;left:0;display:flex;flex-direction:column;gap:14px;padding:14px;overflow:visible}
   .box,.box.intro,.box.b2,.box.b3,.box.b4{position:relative;top:auto;left:auto;width:100%;height:auto;min-height:96px;transform:none;opacity:1}
   .box.intro{min-height:0;padding:38px 4px 30px}
@@ -258,7 +261,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
 <body>
 <div id="loader"><span></span></div>
 
-<aside class="photo"><img src="/preview/assets/portrait-column.webp" alt="Safi Ullah, SEO and web specialist" width="800" height="1200" fetchpriority="high"></aside>
+<aside class="photo"><img class="d" src="/preview/assets/portrait-column.webp" alt="Safi Ullah, SEO and web specialist" width="800" height="1200" fetchpriority="high"><img class="m" src="/preview/assets/portrait-mobile.webp" alt="Safi Ullah, SEO and web specialist" width="820" height="842"></aside>
 
 <main class="grid" id="grid">
 
