@@ -386,9 +386,9 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
         </div>
 
         <div class="badges">
-          <div class="badge"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5h6v2"/></svg><b data-count="5" data-suffix="+">0</b><span>Years experience</span></div>
-          <div class="badge"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="1"/><path d="M8 21h8M12 18v3"/></svg><b data-count="13">0</b><span>Websites built &amp; managed</span></div>
-          <div class="badge"><svg viewBox="0 0 24 24"><path d="M3 17 9 11l4 4 8-8"/><path d="M15 7h6v6"/></svg><b data-count="40" data-suffix="%">0</b><span>Organic growth, 247</span></div>
+          <div class="badge"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5h6v2"/></svg><b data-count="5" data-suffix="+">5+</b><span>Years experience</span></div>
+          <div class="badge"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="1"/><path d="M8 21h8M12 18v3"/></svg><b data-count="13">13</b><span>Websites built &amp; managed</span></div>
+          <div class="badge"><svg viewBox="0 0 24 24"><path d="M3 17 9 11l4 4 8-8"/><path d="M15 7h6v6"/></svg><b data-count="40" data-suffix="%">40%</b><span>Organic growth, 247</span></div>
         </div>
 
         <h6 class="sec"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h10"/></svg>What I do</h6>
@@ -594,22 +594,22 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
      l:[['https://hollyholistic.com','Visit live site'],['/holly-holistic.html','Read case study']]},
     {n:'Trendyad',img:'/assets/t-trendyad.webp',c:'Trendyad',cat:'Website & SEO',f3:['Scope','Classifieds marketplace'],
      d:'Classifieds marketplace for the UAE: site work and ongoing search optimisation.',s:[],
-     l:[['https://trendyad.ae','Visit live site']]},
+     l:[['https://trendyad.ae','Visit live site'],['/trendyad.html','Read case study']]},
     {n:'Scenic Tours Dubai',img:'/assets/t-scenic.webp',c:'Scenic Tours Dubai',cat:'Website & SEO',f3:['Scope','Buggy and quad bike tours'],
      d:'Tour operator site for desert buggy and quad bike tours in Dubai.',s:[],
-     l:[['https://scenictoursdubai.com','Visit live site']]},
+     l:[['https://scenictoursdubai.com','Visit live site'],['/scenic-tours-dubai.html','Read case study']]},
     {n:'Sion Consulting',img:'/assets/t-sion.webp',c:'Sion Consulting',cat:'Website & SEO',f3:['Scope','Recruitment, logistics, Germany'],
      d:'Recruitment and logistics consultancy site for the German market.',s:[],
-     l:[['https://sionconsulting.de/','Visit live site']]},
+     l:[['https://sionconsulting.de/','Visit live site'],['/sion-consulting.html','Read case study']]},
     {n:'Sardar & Co',img:'/assets/t-sardar.webp',c:'Sardar & Co',cat:'Website & SEO',f3:['Scope','Luxury sanitary fittings'],
      d:'Store site for a luxury sanitaryware and fittings brand.',s:[],
-     l:[['https://sardarandco.com','Visit live site']]},
+     l:[['https://sardarandco.com','Visit live site'],['/sardar-and-co.html','Read case study']]},
     {n:'Buggy Tours',img:'/assets/t-buggy.webp',c:'Buggy Tours',cat:'Website & SEO',f3:['Scope','Desert buggy tours'],
      d:'Desert buggy tour operator site, built for search and direct bookings.',s:[],
-     l:[['https://buggytours.ae','Visit live site']]},
+     l:[['https://buggytours.ae','Visit live site'],['/buggy-tours.html','Read case study']]},
     {n:'Bondior',img:'/assets/t-bondior.webp',c:'Bondior',cat:'Website & SEO',f3:['Scope','Perfume store'],
      d:'Perfume store site with a scent finder and product catalogue.',s:[],
-     l:[['https://bondior.com','Visit live site']]}
+     l:[['https://bondior.com','Visit live site'],['/bondior.html','Read case study']]}
   ];
   var tilesEl=document.getElementById('tiles'),detail=document.getElementById('detail'),cur=0;
   P.forEach(function(p,i){
@@ -627,7 +627,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
     var f3=p.f3[0]+'</b> : <span class="v">'+p.f3[1]+'</span>';
     document.getElementById('dyear').parentElement.innerHTML='<b>'+p.f3[0]+'</b> : <span class="v" id="dyear">'+p.f3[1]+'</span>';
     document.getElementById('ddesc').textContent=p.d;
-    var st=document.getElementById('dstats');st.innerHTML='';
+    var st=document.getElementById('dstats');st.innerHTML='';st.style.display=p.s.length?'flex':'none';
     p.s.forEach(function(x){var d=document.createElement('div');d.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span>';st.appendChild(d);});
     var bt=document.getElementById('dbtns');bt.innerHTML='';
     p.l.forEach(function(x,k){var a=document.createElement('a');a.className='btn'+(k?' ghost':'');a.href=x[0];a.target=x[0].charAt(0)==='/'?'_self':'_blank';a.rel='noopener';a.textContent=x[1];bt.appendChild(a);});
