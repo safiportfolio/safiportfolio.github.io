@@ -329,7 +329,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
           <a class="btn ghost" href="https://iamsafiullah.github.io/portfolio/" target="_blank" rel="noopener">My blog <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
 
-        <div class="resume">
+        <div class="resume" id="resume">
           <div class="tabs" role="tablist">
             <button class="tab active" data-tab="0" role="tab"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5h6v2"/></svg>Experience</button>
             <button class="tab" data-tab="1" role="tab"><svg viewBox="0 0 24 24"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg>Education</button>
@@ -392,7 +392,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
           <div class="badge"><svg viewBox="0 0 24 24"><path d="M3 17 9 11l4 4 8-8"/><path d="M15 7h6v6"/></svg><b data-count="40" data-suffix="%">40%</b><span>Organic growth, 247</span></div>
         </div>
 
-        <h6 class="sec"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h10"/></svg>What I do</h6>
+        <h6 class="sec" id="services"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h10"/></svg>What I do</h6>
         <div class="svc">
           <div><div class="t"><i>01</i>SEO &amp; AI search</div><p>Technical audits, on-page work and schema, plus GEO and AEO so ChatGPT, Perplexity and Google AI Overviews quote your business.</p></div>
           <div><div class="t"><i>02</i>Google &amp; Meta Ads</div><p>Campaigns built around your margins, ad copy tested weekly, budgets watched daily, CPA reported every month.</p></div>
@@ -402,7 +402,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
           <div><div class="t"><i>06</i>Content &amp; GEO</div><p>Pages written for real questions, structured data, llms.txt and entity work so AI tools describe you correctly.</p></div>
         </div>
 
-        <h6 class="sec"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Packages in AED</h6>
+        <h6 class="sec" id="pricing"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Packages in AED</h6>
         <div class="packs">
           <div class="pack"><h5>Starter</h5><div class="name">Basic SEO</div><div class="price">800</div><div class="per">AED / month</div>
             <ul><li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>Technical SEO audit</li><li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>On-page work, 10 pages</li><li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>Google Business Profile setup</li><li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>Monthly ranking report</li></ul>
@@ -416,7 +416,7 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
         </div>
         <p class="note">Monthly SEO, no lock in. Web development starts at AED 800 one time. Prices exclude VAT. Rankings take time, no position is guaranteed.</p>
 
-        <h6 class="sec"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>Latest articles</h6>
+        <h6 class="sec" id="articles"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>Latest articles</h6>
         <div class="arts">
           <a class="art" href="https://iamsafiullah.github.io/portfolio/blog/seo-cost-dubai/" target="_blank" rel="noopener"><em>SEO pricing</em><b>How much does SEO cost in Dubai?</b><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
           <a class="art" href="https://iamsafiullah.github.io/portfolio/blog/search-console-ai-reporting-uae/" target="_blank" rel="noopener"><em>AI search news</em><b>Search Console now shows AI search traffic</b><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -540,6 +540,18 @@ svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke
     }
   });
   if(location.hash){var t=document.querySelector(location.hash);if(t&&t.classList.contains('box'))setTimeout(function(){openBox(t)},400);}
+  var SECTIONS={services:'#services',pricing:'#pricing',resume:'#resume',articles:'#articles'};
+  function openSection(id){
+    var about=document.getElementById('b2'), el=document.querySelector(SECTIONS[id]);
+    if(!about||!el) return;
+    openBox(about);
+    var panel=about.querySelector('.panel');
+    if(panel){ var pr=panel.getBoundingClientRect(), er=el.getBoundingClientRect(); panel.scrollTop += (er.top-pr.top)-24; }
+  }
+  if(location.hash){
+    var key=location.hash.replace('#','');
+    if(SECTIONS[key]) setTimeout(function(){openSection(key)},500);
+  }
 
   /* rotating role */
   var roles=['SEO Specialist','Digital Marketer','Web Developer','GEO & AEO Expert'],ri=0,ci=0,del=false,el=document.getElementById('rot');
