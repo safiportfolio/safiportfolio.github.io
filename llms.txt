@@ -33,7 +33,7 @@
 - Your Doctors Online Case Study: https://safiullahportfolio.github.io/your-doctors-online.html
 
 ## Writing
-- Blog: https://safiullahportfolio.github.io/blog/index.html
+- Blog: https://safiullahportfolio.github.io/blog/
 
 ## Contact
 - WhatsApp: https://wa.me/971562221544
