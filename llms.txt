@@ -1,0 +1,42 @@
+# Safi Ullah
+
+> SEO, GEO (generative engine optimisation) and AEO (answer engine optimisation) specialist and web developer based in Abu Dhabi, UAE. Five years of experience and 13 client websites built and managed, mostly UAE small businesses.
+
+## What he does
+- SEO and AI search: technical audits, on-page work, schema, internal linking, and GEO/AEO so businesses are quoted in ChatGPT, Perplexity and Google AI Overviews.
+- Google and Meta Ads: campaigns built around margins, weekly ad copy tests, monthly cost-per-lead reporting.
+- Web development: WordPress, Shopify and custom sites that load fast and are search-ready from day one.
+- Local SEO and Google Business Profile: setup, categories, reviews and local landing pages for Abu Dhabi, Dubai and the wider UAE.
+- Analytics: GA4, Search Console and Looker Studio reporting.
+
+## Pricing (AED, VAT excluded)
+- Basic SEO: 800 per month
+- Growth SEO: 1,800 per month
+- Full SEO: 3,500 per month
+- Web development: from 800 one time
+
+## Pages
+- Home: https://safiullahportfolio.github.io/
+- Portfolio, all work: https://safiullahportfolio.github.io/work.html
+- 247 Uniforms Case Study: SEO and WordPress Rebuild: https://safiullahportfolio.github.io/247-uniforms.html
+- Alfa Adventures Case Study: https://safiullahportfolio.github.io/alfa-adventures.html
+- Baramdat Solutions Case Study: https://safiullahportfolio.github.io/baramdat-solutions.html
+- Bondior Case Study: https://safiullahportfolio.github.io/bondior.html
+- Buggy Tours Case Study: https://safiullahportfolio.github.io/buggy-tours.html
+- Holly Holistic: Shopify Storefront &amp; SEO: https://safiullahportfolio.github.io/holly-holistic.html
+- Manchu Transport Case Study: https://safiullahportfolio.github.io/manchu-transport.html
+- Sardar &amp; Co Case Study: https://safiullahportfolio.github.io/sardar-and-co.html
+- Scenic Tours Dubai Case Study: https://safiullahportfolio.github.io/scenic-tours-dubai.html
+- Sion Consulting Case Study: https://safiullahportfolio.github.io/sion-consulting.html
+- Tasreea Business Center Case Study: Technical SEO: https://safiullahportfolio.github.io/tasreea-business-center.html
+- Trendy by AD Case Study: https://safiullahportfolio.github.io/trendyad.html
+- Your Doctors Online Case Study: https://safiullahportfolio.github.io/your-doctors-online.html
+
+## Writing
+- Blog: https://iamsafiullah.github.io/portfolio/
+
+## Contact
+- WhatsApp: https://wa.me/971562221544
+- Phone: +971 56 222 1544
+- Email: safiorakzai007@gmail.com
+- Location: Abu Dhabi, UAE. Works across Dubai and the Emirates, and remotely.
